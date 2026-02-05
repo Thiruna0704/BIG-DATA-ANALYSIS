@@ -1,8 +1,13 @@
 "COMPANY":CODTECH IT SOLUTIONS
+
 "NAME":THIRUNAVUKARASU M
+
 "INTERN ID":CTIS5098
+
 "DOMAIN":DATA ANALYTICS
+
 "DURATION":4 WEEKS
+
 "MENTOR":NEELA SANTOSH
 # 🎬 Netflix Movie Big Data Analysis using PySpark
 
@@ -58,3 +63,5 @@ The dataset contains Netflix movie information with the following columns:
 ### 1️⃣ Install Dependencies
 ```bash
 pip install pyspark
+#OUTPUT
+<img width="354" height="419" alt="Image" src="https://github.com/user-attachments/assets/826f3fd6-4aa4-4bf9-9f62-e74395dcfd1a" />
